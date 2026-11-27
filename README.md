@@ -27,13 +27,12 @@ O projeto utiliza o framework Laravel, buscando proporcionar uma aplicação org
 
 ## ⚙️ Funcionalidades
 
-O sistema reúne funcionalidades voltadas ao gerenciamento de uma agenda.
+O sistema foi desenvolvido com o propósito de tornar o gerenciamento de uma agenda mais simples e organizado, contando com:
 
-- Organização e gerenciamento de informações da agenda.
-- Interface para interação com o sistema.
-- Estrutura de aplicação web desenvolvida com Laravel.
-
-> As funcionalidades podem ser detalhadas de acordo com os recursos efetivamente implementados no projeto.
+    Organização de informações relacionadas à agenda.
+    Gerenciamento de dados por meio da aplicação.
+    Interface para interação e navegação pelo sistema.
+    Estrutura web desenvolvida com o framework Laravel.
 
 ---
 
