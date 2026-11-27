@@ -1,58 +1,167 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+README.md — Agenda PRO
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<p align="center"> <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="350" alt="Laravel Logo"> </p>
 
-## About Laravel
+<h1 align="center">📅 Agenda PRO</h1>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<p align="center"> Sistema de gerenciamento de agenda desenvolvido como projeto acadêmico. </p>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<p align="center"> <img src="https://img.shields.io/badge/Projeto-Agenda%20PRO-ef4444?style=for-the-badge"> <img src="https://img.shields.io/badge/Framework-Laravel-red?style=for-the-badge&logo=laravel"> <img src="https://img.shields.io/badge/Status-Desenvolvido-success?style=for-the-badge"> </p>
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## 👩‍💻 Identificação da Aluna
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- **Nome completo:** Maryanna Ramos de Oliveira - 34°
+- **Projeto:** Agenda PRO
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+## 📌 Sobre o Projeto
 
-## Agentic Development
+O **Agenda PRO** é uma aplicação web desenvolvida com o objetivo de oferecer uma solução para organização e gerenciamento de compromissos e atividades.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+O projeto utiliza o framework Laravel, buscando proporcionar uma aplicação organizada, funcional e de fácil utilização.
+
+---
+
+## ⚙️ Funcionalidades
+
+O sistema reúne funcionalidades voltadas ao gerenciamento de uma agenda.
+
+- Organização e gerenciamento de informações da agenda.
+- Interface para interação com o sistema.
+- Estrutura de aplicação web desenvolvida com Laravel.
+
+> As funcionalidades podem ser detalhadas de acordo com os recursos efetivamente implementados no projeto.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **PHP** – Linguagem de programação.
+- **Laravel** – Framework utilizado no desenvolvimento da aplicação.
+- **Composer** – Gerenciador de dependências do PHP.
+- **MySQL** – Banco de dados, caso configurado no projeto.
+- **HTML e CSS** – Estruturação e estilização das páginas.
+
+---
+
+## 🚀 Como executar o projeto
+
+### Pré-requisitos
+
+Antes de começar, certifique-se de ter instalado:
+
+- PHP
+- Composer
+- Node.js e NPM
+- Banco de dados configurado, caso necessário.
+
+### 1\. Clone o repositório
+
+bash
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+git clone URL_DO_SEU_REPOSITORIO
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+### 2\. Acesse a pasta do projeto
 
-## Contributing
+bash
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```bash
+cd agenda-pro
+```
 
-## Code of Conduct
+### 3\. Instale as dependências do PHP
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+bash
 
-## Security Vulnerabilities
+```bash
+composer install
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 4\. Configure o ambiente
 
-## License
+Crie o arquivo `.env` a partir do exemplo:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+bash
+
+```bash
+cp .env.example .env
+```
+
+Gere a chave da aplicação:
+
+bash
+
+```bash
+php artisan key:generate
+```
+
+Configure as informações do banco de dados no arquivo `.env`, se necessário.
+
+### 5\. Instale as dependências do front-end
+
+bash
+
+```bash
+npm install
+```
+
+### 6\. Execute as migrações
+
+Caso o projeto utilize banco de dados e possua migrações:
+
+bash
+
+```bash
+php artisan migrate
+```
+
+### 7\. Inicie a aplicação
+
+Em um terminal:
+
+bash
+
+```bash
+php artisan serve
+```
+
+Em outro terminal, caso utilize Vite:
+
+bash
+
+```bash
+npm run dev
+```
+
+Acesse a aplicação pelo endereço:
+
+text
+
+```text
+http://127.0.0.1:8000
+```
+
+---
+
+## 📚 Sobre o Laravel
+
+Este projeto utiliza o [Laravel](<https://laravel.com>), um framework PHP que oferece uma estrutura moderna para o desenvolvimento de aplicações web.
+
+Para saber mais, consulte a [documentação oficial do Laravel](<https://laravel.com/docs>).
+
+---
+
+## 📄 Licença
+
+O Laravel é um software de código aberto licenciado sob a licença MIT.
+
+---
+
+<p align="center"> Desenvolvido por <strong>Maryanna Ramos de Oliveira</strong> 💗 </p>
+
+<p align="center"> <strong>Projeto acadêmico — Agenda PRO</strong> </p>
