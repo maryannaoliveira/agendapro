@@ -10,9 +10,10 @@ README.md — Agenda PRO
 
 ---
 
-## 👩‍💻 Identificação da Aluna
+## 👩‍💻 Identificação das Alunas
 
 - **Nome completo:** Maryanna Ramos de Oliveira - 34°
+- **Nome completo:** Mary Cecilia Ramos de Oliveira - 35°
 - **Projeto:** Agenda PRO
 
 ---
