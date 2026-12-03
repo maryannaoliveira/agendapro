@@ -161,6 +161,6 @@ O Laravel é um software de código aberto licenciado sob a licença MIT.
 
 ---
 
-<p align="center"> Desenvolvido por <strong>Maryanna Ramos de Oliveira</strong> 💗 </p>
+<p align="center"> Desenvolvido por <strong>Maryanna Ramos de Oliveira & Mary Cecilia Ramos de Oliveira</strong> 💗 </p>
 
 <p align="center"> <strong>Projeto acadêmico — Agenda PRO</strong> </p>
